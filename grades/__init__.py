@@ -1,0 +1,1 @@
+from .grade_manager import add_grade, load_grades
